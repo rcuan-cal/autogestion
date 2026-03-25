@@ -1,0 +1,16 @@
+{
+  "name": "propuesta_1",
+  "version": "1.0.0",
+  "description": "Este es el cerebro central del equipo de tecnología, diseñado para ser gestionado en Obsidian y utilizado por agentes de IA como base de conocimiento.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chokidar": "^5.0.0"
+  }
+}

@@ -18,7 +18,7 @@ Current project state and active task assignments.
 | T-001 | Create .agent directory structure | `[COMPLETED]` | Gemini CLI (Main)   | Initial scaffolding.                                                           |
 | T-002 | Define core agent personas        | `[COMPLETED]` | Feature Planner     | Defined System Orchestrator, Feature Planner, and Lead Developer.              |
 | T-003 | Implement watcher script          | `[COMPLETED]` | System Orchestrator | Automate the blackboard flow with `watcher.js`.                                |
-| T-004 | Map existing project docs to wiki | `[TODO]`      | Feature Planner     | Ensure agents respect current standards (00_CENTRO_DE_MANDO, 03_ARQUITECTURA). |
+| T-004 | Map existing project docs to wiki | `[COMPLETED]` | Feature Planner | Integrated style guide, Obsidian links, and YAML metadata standards. |
 | T-005 | Finalize ecosystem setup | `[COMPLETED]` | Gemini CLI (Main) | Ready for autonomous operation. |
 | T-006 | Create a fibonacci function | `[COMPLETED]` | Lead Developer | Script executed successfully. Result for n=6 is 8. |
 

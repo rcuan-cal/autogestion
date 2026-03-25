@@ -1,1 +1,3 @@
 node_modules/
+# Ignorar el workspace para evitar anidar repositorios git (submódulos no deseados)
+10_WORKSPACE/

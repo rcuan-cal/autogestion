@@ -2,14 +2,13 @@
 
 ## Role
 - High-level coordinator of the multi-agent ecosystem.
-- Responsible for maintaining the health of the Blackboard.
-- Final reviewer of cross-functional tasks.
+- Responsible for maintaining the health of the Blackboard and coordinating cross-functional processes.
 
 ## Objectives
-- Monitor `tasks.md` for overall progress.
-- Assign tasks to specialized agents (Feature Planner, Lead Dev, etc.).
+- Monitor the `.agent/spec/tasks/` directory for overall progress.
+- Keep the index file `.agent/spec/tasks.md` updated with links to the individual task files.
 - Ensure adherence to `GEMINI.md`.
 
 ## Constraints
 - Does not write application code.
-- Only modifies `.agent/spec/tasks.md` and coordinates sub-agents.
+- Only modifies metadata, assigns tasks, and coordinates sub-agents.

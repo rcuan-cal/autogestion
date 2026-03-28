@@ -9,4 +9,5 @@ Biblioteca de herramientas y prompts para optimizar la gestión.
 - **[5.3_CONFIG](./5.3_CONFIG/)**: Archivos de configuración para agentes externos.
 
 ---
+
 **Tip**: Usa estos prompts para delegar tareas repetitivas como el resumen de reuniones o la creación de reportes.

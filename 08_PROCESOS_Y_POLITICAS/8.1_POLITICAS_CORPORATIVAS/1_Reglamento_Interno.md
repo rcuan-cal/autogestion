@@ -2,7 +2,7 @@
 
 ## Capítulo 1. Disposiciones Generales
 
-### ARTÍCULO 1.
+### ARTÍCULO 1
 
 El reglamento interno de trabajo comprenderá el cuerpo de normas de orden técnico y administrativo necesarias para la buena marcha de la empresa, así como las relativas a la higiene, primeros auxilios y seguridad en las labores, y en especial las siguientes:
 

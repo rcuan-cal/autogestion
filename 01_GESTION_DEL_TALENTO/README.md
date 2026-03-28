@@ -10,6 +10,7 @@ Enfoque en el desarrollo, bienestar y retención del equipo técnico.
 - **[1.4_ONE_ON_ONES](./1.4_ONE_ON_ONES/)**: Historial y plantillas para reuniones periódicas.
 
 ## 🎯 Objetivos
+
 - Reducir el tiempo de rampa de nuevos ingresos.
 - Proporcionar rutas de crecimiento claras (Tech Lead vs Individual Contributor).
 - Mantener un canal de feedback honesto y constante.

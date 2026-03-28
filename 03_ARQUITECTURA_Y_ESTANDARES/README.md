@@ -10,6 +10,7 @@ La fuente de verdad técnica para todo el software construido en el equipo.
 - **[3.4_GUIAS_DE_ESTILO](./3.4_GUIAS_DE_ESTILO/)**: Estándares de código para cada lenguaje.
 
 ## 🛠️ Stack Principal
+
 - **Backend**: Python (Django/FastAPI), Node.js.
 - **Frontend**: TypeScript (React/Vue).
 - **Infraestructura**: AWS, Docker, Kubernetes.

@@ -1,1 +1,3 @@
-﻿agents:\n  jira_expert: enabled\n  code_reviewer: enabled
+﻿agents:
+  jira_expert: enabled
+  code_reviewer: enabled

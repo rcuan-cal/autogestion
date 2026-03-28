@@ -5,6 +5,7 @@ Este documento define de manera detallada los niveles de seniority para roles t�
 ## 1. Framework de Dimensiones
 
 Evaluamos el crecimiento en 5 dimensiones clave:
+
 1. **Competencias Técnicas**: Profundidad y amplitud en lenguajes, frameworks y herramientas.
 2. **Resolución de Problemas**: Nivel de problemas que puede resolver independientemente y metodología (debugging).
 3. **Diseño y Arquitectura**: Conocimiento de patrones, escalabilidad, performance y mantenibilidad.
@@ -16,20 +17,22 @@ Evaluamos el crecimiento en 5 dimensiones clave:
 ## 2. Niveles de Ingeniería
 
 ### Nivel 1: Junior Developer (0-2 años)
-* **Supervisión**: Alta. Requiere guía para tareas complejas.
-* **Autonomía**: Limitada a tareas bien definidas y documentadas.
-* **Impacto**: Individual, sobre features específicas o corrección de bugs.
-* **Responsabilidades**:
+
+- **Supervisión**: Alta. Requiere guía para tareas complejas.
+- **Autonomía**: Limitada a tareas bien definidas y documentadas.
+- **Impacto**: Individual, sobre features específicas o corrección de bugs.
+- **Responsabilidades**:
   - Implementar features bien definidas con especificaciones claras.
   - Escribir tests unitarios básicos para código nuevo.
   - Seguir estándares de código del equipo.
   - Aprender proactivamente y hacer preguntas para desbloquearse.
 
 ### Nivel 2: Mid-Level Developer (2-5 años)
-* **Supervisión**: Moderada.
-* **Autonomía**: Alta en tareas familiares, moderada en arquitecturas nuevas.
-* **Impacto**: A nivel de equipo. Contribuye a múltiples features y componentes.
-* **Responsabilidades**:
+
+- **Supervisión**: Moderada.
+- **Autonomía**: Alta en tareas familiares, moderada en arquitecturas nuevas.
+- **Impacto**: A nivel de equipo. Contribuye a múltiples features y componentes.
+- **Responsabilidades**:
   - Liderar implementación de features complejas de inicio a fin.
   - Diseñar APIs e interfaces entre componentes.
   - Realizar refactoring significativo de código legacy.
@@ -37,28 +40,31 @@ Evaluamos el crecimiento en 5 dimensiones clave:
   - Conducir Code Reviews como reviewer principal.
 
 ### Nivel 3: Senior Developer (5+ años)
-* **Supervisión**: Mínima.
-* **Autonomía**: Alta en todas las áreas técnicas.
-* **Impacto**: Organizacional. Afecta la arquitectura y la estrategia técnica.
-* **Responsabilidades**:
+
+- **Supervisión**: Mínima.
+- **Autonomía**: Alta en todas las áreas técnicas.
+- **Impacto**: Organizacional. Afecta la arquitectura y la estrategia técnica.
+- **Responsabilidades**:
   - Diseñar arquitectura de sistemas complejos y escalables (Microservicios, Event-Driven).
-  - Definir el *Technical Roadmap* y establecer estándares de ingeniería.
+  - Definir el _Technical Roadmap_ y establecer estándares de ingeniería.
   - Liderar equipos técnicos sin autoridad formal.
   - Evaluar y adoptar nuevas tecnologías (PoCs, Tech Radar).
 
 ### Nivel 4: Staff Engineer (8+ años)
-* **Supervisión**: Completamente autónomo.
-* **Autonomía**: Define dirección técnica para múltiples equipos.
-* **Impacto**: Organizacional, en estrategia técnica, cultura y negocio.
-* **Responsabilidades**:
+
+- **Supervisión**: Completamente autónomo.
+- **Autonomía**: Define dirección técnica para múltiples equipos.
+- **Impacto**: Organizacional, en estrategia técnica, cultura y negocio.
+- **Responsabilidades**:
   - Resolver conflictos técnicos críticos entre diferentes equipos.
   - Representar a la empresa en comunidades técnicas.
   - Liderar transformaciones técnicas masivas (ej. migración a Cloud, cambios de framework base).
   - Influir directamente en la estrategia de producto desde la perspectiva técnica.
 
 ### Nivel 5: Principal Engineer (12+ años)
-* **Impacto**: Industria y Estrategia Corporativa.
-* **Responsabilidades**:
+
+- **Impacto**: Industria y Estrategia Corporativa.
+- **Responsabilidades**:
   - Toma de decisiones a nivel CTO.
   - Visión técnica a largo plazo (5+ años).
   - Evaluación de fusiones, adquisiciones tecnológicas y due diligence.
